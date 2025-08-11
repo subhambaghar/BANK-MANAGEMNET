@@ -1,0 +1,32 @@
+[
+    {
+        "First Name": "Subham",
+        "Last Name": "Baghar",
+        "Age": 23,
+        "Email": "subham@gmail.com",
+        "Phone Number": "1234567890",
+        "Account Number": "7739320029",
+        "Pin": 1523,
+        "Balance": 45000.0
+    },
+    {
+        "First Name": "Sourav",
+        "Last Name": "Baghar",
+        "Age": 21,
+        "Email": "krish@gmail.com",
+        "Phone Number": "9087654321",
+        "Account Number": "4859304599",
+        "Pin": 1910,
+        "Balance": 25000.0
+    },
+    {
+        "First Name": "Deepak ",
+        "Last Name": "Baghar",
+        "Age": 30,
+        "Email": "deepak@gmail.com",
+        "Phone Number": "8907654321",
+        "Account Number": "9930754871",
+        "Pin": 1000,
+        "Balance": 0.0
+    }
+]

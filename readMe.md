@@ -1,0 +1,6 @@
+Bank Account - (1)
+Deposite Money - (2)
+Withdraw Money - (3)
+Details - (4)
+Update Details - (5)
+Delete Account - (6)
